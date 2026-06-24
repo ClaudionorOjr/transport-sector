@@ -1,3 +1,9 @@
+import { DriverForm } from "./driver-form";
+
 export default function DriversPage() {
-  return <main>Hello World!</main>;
+  return (
+    <div className="flex w-full p-4">
+      <DriverForm />
+    </div>
+  );
 }
