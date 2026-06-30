@@ -3,6 +3,7 @@ import {
   ChevronsDown,
   ChevronsUpDown,
   ChevronsUpDownIcon,
+  HomeIcon,
   LayoutDashboard,
   LayoutDashboardIcon,
 } from "lucide-react";
@@ -38,8 +39,11 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
       <SidebarHeader>
         <SidebarGroup>
           <SidebarGroupLabel>
-            <Link href={"/"} className="flex items-center gap-2">
-              <Car /> LOGO
+            <Link
+              href={"/"}
+              className="flex items-start gap-2 text-lg text-white hover:text-muted-foreground"
+            >
+              <HomeIcon /> Início
             </Link>
           </SidebarGroupLabel>
         </SidebarGroup>
@@ -59,11 +63,6 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
             />
           </SidebarMenuItem>
         </SidebarGroup>
-        <SidebarMenu>
-          <SidebarMenuItem>
-            <ModeToggle />
-          </SidebarMenuItem>
-        </SidebarMenu>
       </SidebarContent>
       <SidebarFooter>
         <NavUser />
